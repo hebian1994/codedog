@@ -1116,9 +1116,9 @@ def main():
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except Exception as e:
-        print(f"Error: {str(e)}")
-        print("\nDetailed error information:")
-        traceback.print_exc()
+    # try:
+    main()
+    # except Exception as e:
+    #     print(f"Error: {str(e)}")
+    #     print("\nDetailed error information:")
+    #     traceback.print_exc()
